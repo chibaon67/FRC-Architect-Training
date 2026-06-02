@@ -5,21 +5,22 @@
 Become an elite FRC software architect capable of leading Team 3735's software organization through spec-driven development and agentic workflows.
 
 ## Current Level
-
-### Mastered
 - State Machines
 - Events
-- Transitions
 - Properties
+- Transitions
 - Fault States
 - Orchestration
-- Derived Conditions
-
-### Current Topic
-- Orchestration
-
-### Next Topic
+- Coupling
 - Interfaces
+- Contracts
+- Requirements
+
+Current Topic:
+- Requirements Engineering
+
+Next Topic:
+- Acceptance Tests
 
 ## Projects
 
